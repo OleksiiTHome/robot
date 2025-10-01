@@ -1,0 +1,22 @@
+.app {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    width: 340px;
+    max-width: 100%;
+    color: #fff;
+}
+
+.d-flex {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.d-flex.column {
+    flex-direction: column;
+    align-items: center;
+}

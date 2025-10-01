@@ -1,0 +1,24 @@
+{
+    "name": "robot-server",
+    "keywords": [],
+    "author": "Oleksii Tsulun",
+    "dependencies": {
+        "better-sqlite3": "^11.10.0",
+        "cors": "^2.8.5",
+        "express": "^5.1.0",
+        "sqlite3": "^5.1.7"
+    },
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js",
+        "test": "NODE_ENV=test mocha --timeout 5000 \"**/*.test.js\" --ignore \"node_modules/**\""
+    },
+    "devDependencies": {
+        "mocha": "^11.7.2",
+        "nodemon": "^3.1.10",
+        "should": "^13.2.3",
+        "supertest": "^7.1.4"
+    }
+}

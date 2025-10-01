@@ -1,0 +1,19 @@
+.tabletop {
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #444;
+  margin: 0 auto;
+  box-sizing: border-box;
+  margin-top: 20px;
+  background-color: #283538;
+}
+
+.tabletop.disabled {
+  cursor: not-allowed;
+}
+
+.row {
+  flex: 1;
+  display: flex;
+}
