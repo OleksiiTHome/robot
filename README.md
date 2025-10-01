@@ -29,7 +29,7 @@ npm run dev
 Run in another terminal tab/window:
 
 ```
-cd ../server
+cd server
 npm run dev
 ```
 
